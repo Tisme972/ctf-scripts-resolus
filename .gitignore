@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Données de challenge (captures, dumps, fichiers volumineux à ne pas commiter)
+*.pcap
+*.pcapng
+*.dmp
+*.dd
+*.vmdk
+*.ova
+*.kdbx
+secretsdump_output.txt
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
